@@ -11,14 +11,12 @@ jobs:
     - name: Checkout code
       uses: actions/checkout@v4
 
-    # [추가] 자바 실행 환경 세팅
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
         java-version: '17'
         distribution: 'temurin'
 
-    # [추가] 스프링부트 프로젝트 빌드 (.jar 파일 생성)
     - name: Build with Gradle
       run: |
         chmod +x ./gradlew
@@ -35,4 +33,4 @@ jobs:
       with:
         context: .
         push: true
-        tags: s26039-bit/anabada-project:latest
+        tags: ahnyul/anabada-project:latest
